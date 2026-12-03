@@ -65,7 +65,7 @@ Power-BI-Executive-Sales-Dashboard/
 │   └── Sales_Data.xlsx
 │
 ├── Screenshots/
-│   └── Executive_Sales_Dashboard.png
+│   └── Executive_Sales_Dashboard.png.png
 │
 └── README.md
 ```
