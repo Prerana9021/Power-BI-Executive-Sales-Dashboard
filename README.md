@@ -72,7 +72,7 @@ Power-BI-Executive-Sales-Dashboard/
 
 ## Dashboard Preview
 
-![Executive Sales Dashboard](Screenshots/Executive_Sales_Dashboard.png)
+![Executive Sales Dashboard](./Executive_Sales_Dashboard.png.png)
 
 ## Conclusion
 
